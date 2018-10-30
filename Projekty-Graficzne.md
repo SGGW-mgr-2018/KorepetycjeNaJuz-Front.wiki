@@ -2,7 +2,7 @@
 
 ## Mockupy
 
-[pdf](www.google.pl)
+[pdf](https://www.google.pl)
 
 -- Ver 0.1 - Zmiany --
 1. Dodane pole telefon w formularzu.
