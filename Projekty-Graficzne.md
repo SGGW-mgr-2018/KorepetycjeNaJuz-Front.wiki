@@ -1,8 +1,8 @@
-# Mockupy
+# Lista projektów graficznych
 
-## Link do PDF'a
+## Mockupy
 
-[link](www.google.pl)
+[pdf ver 0.1](www.google.pl)
 
 -- Ver 0.1 --
 1. Dodane pole telefon w formularzu.
