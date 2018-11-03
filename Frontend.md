@@ -1,9 +1,14 @@
 Dyskusje Frontend
 
+## API
+
+Link do API: http://korepetycjenajuzapi.azurewebsites.net/swagger/index.html
+
+
+## START
 Przeczytajcie sobie troszkę tego: https://vuejs.org/v2/style-guide/ oraz https://vuejs.org/v2/guide/
 
 Zwróćcie uwagę na:
-
 https://vuejs.org/v2/style-guide/#Single-file-component-filename-casing-strongly-recommended
 https://vuejs.org/v2/style-guide/#Tightly-coupled-component-names-strongly-recommended
 https://vuejs.org/v2/style-guide/#Order-of-words-in-component-names-strongly-recommended
