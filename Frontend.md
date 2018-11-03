@@ -1,5 +1,3 @@
-Dyskusje Frontend
-
 ## API
 
 Link do API: http://korepetycjenajuzapi.azurewebsites.net/swagger/index.html
