@@ -6,6 +6,6 @@
 
 -- Ver 0.1 - Zmiany --
 1. Dodane pole telefon w formularzu.
-2. Dodany widok z wypisanymi korepetycjami po wybraniu dnia na kalendarzu.
+2. Dodany widok z wypisanymi korepetycjami po wybraniu dnia w kalendarzu.
 3. Zmiana nazwy widoku "Informacje o korepetytorze" na "Informacje o użytkowniku".
 4. Dodanie przycisku usuwającego powiadomienia.
