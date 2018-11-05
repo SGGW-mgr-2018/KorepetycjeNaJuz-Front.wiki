@@ -16,3 +16,8 @@ https://vuejs.org/v2/style-guide/#Directive-shorthands-strongly-recommended
 
 W przypadku, gdy ktoś nie ma zainstalowanego Node.js oraz NPM:
 https://docs.npmjs.com/getting-started/installing-node#installing-npm-from-the-nodejs-site
+
+### UWAGA
+Jeżeli wyskoczy Wam jakiś błąd przy uruchamianiu komendy `npm run dev`, upewnijcie się czy czasem nie update'owaliście brancha. Ktoś mógł dodać jakąś paczkę do naszego `package.json`!
+
+Dlatego należy wpisać komendę `npm i` w terminalu.
