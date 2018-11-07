@@ -1,5 +1,7 @@
 # Lista projektów graficznych
 
+## Grafiki
+
 ## Mockupy
 
 [mockupy v2](https://drive.google.com/file/d/14sX_iwm3hUxSLUdF8aSS6ULGGESBVQ1g/view?usp=sharing)
