@@ -4,6 +4,16 @@ Link do API: http://korepetycjenajuzapi.azurewebsites.net/swagger/index.html
 
 
 ## START
+
+### Oprogramowanie
+
+Vue Devtools (na Firefoxa też jest): https://chrome.google.com/webstore/detail/vuejs-devtools/ljjemllljcmogpfapbkkighbhhppjdbg
+
+W przypadku, gdy ktoś nie ma zainstalowanego Node.js oraz NPM:
+https://docs.npmjs.com/getting-started/installing-node#installing-npm-from-the-nodejs-site
+
+### Dokumentacje
+
 Przeczytajcie sobie troszkę tego: https://vuejs.org/v2/style-guide/ oraz https://vuejs.org/v2/guide/
 
 Zwróćcie uwagę na:
@@ -13,9 +23,6 @@ https://vuejs.org/v2/style-guide/#Order-of-words-in-component-names-strongly-rec
 https://vuejs.org/v2/style-guide/#Self-closing-components-strongly-recommended
 https://vuejs.org/v2/style-guide/#Full-word-component-names-strongly-recommended
 https://vuejs.org/v2/style-guide/#Directive-shorthands-strongly-recommended
-
-W przypadku, gdy ktoś nie ma zainstalowanego Node.js oraz NPM:
-https://docs.npmjs.com/getting-started/installing-node#installing-npm-from-the-nodejs-site
 
 ### UWAGA
 Jeżeli wyskoczy Wam jakiś błąd przy uruchamianiu komendy `npm run dev`, upewnijcie się czy czasem nie update'owaliście brancha. Ktoś mógł dodać jakąś paczkę do naszego `package.json`!
