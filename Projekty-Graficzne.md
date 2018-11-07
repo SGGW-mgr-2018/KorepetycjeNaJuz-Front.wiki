@@ -2,6 +2,8 @@
 
 ## Grafiki
 
+Poproszę o wrzucenie w tym miejscu linków do grafik.
+
 ## Mockupy
 
 [mockupy](https://drive.google.com/open?id=1uomlmpuiQeYscSBWBa8_KzL48m1aj60b)
