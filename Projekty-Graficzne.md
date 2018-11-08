@@ -2,7 +2,8 @@
 
 ## Grafiki
 
-Poproszę o wrzucenie w tym miejscu linków do grafik.
+[Drive z aktualnymi grafikami](https://drive.google.com/drive/folders/1Mjdwhr1EkziMIaCwGnvuhu7NXxh3dwU5?usp=sharing)
+[Zeplin](https://zpl.io/VD4owvg)
 
 ## Mockupy
 
