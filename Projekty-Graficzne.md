@@ -8,6 +8,10 @@
 
 ## Mockupy
 
+[mockupy](https://drive.google.com/open?id=1FR5K302GwJwSv3Mqc6NGz37gxyFBunb-)
+-- Ver 0.3 -- Zmiany:
+1. Spłaszczenie widoku dla map w pop-upach
+
 [mockupy](https://drive.google.com/open?id=1uomlmpuiQeYscSBWBa8_KzL48m1aj60b)
 
 -- Ver 0.2 -- Zmiany:
