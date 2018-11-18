@@ -7,10 +7,10 @@ Link do API: http://korepetycjenajuzapi.azurewebsites.net/swagger/index.html
 
 ### Oprogramowanie
 
-Vue Devtools (na Firefoxa też jest): https://chrome.google.com/webstore/detail/vuejs-devtools/ljjemllljcmogpfapbkkighbhhppjdbg
-
 W przypadku, gdy ktoś nie ma zainstalowanego Node.js oraz NPM:
 https://docs.npmjs.com/getting-started/installing-node#installing-npm-from-the-nodejs-site
+
+Vue Devtools (na Firefoxa też jest): https://chrome.google.com/webstore/detail/vuejs-devtools/ljjemllljcmogpfapbkkighbhhppjdbg
 
 ### Dokumentacje
 
