@@ -12,6 +12,12 @@ https://docs.npmjs.com/getting-started/installing-node#installing-npm-from-the-n
 
 Vue Devtools (na Firefoxa też jest): https://chrome.google.com/webstore/detail/vuejs-devtools/ljjemllljcmogpfapbkkighbhhppjdbg
 
+### GITHUB
+
+PRZEBIEG TWORZENIA ZADANIA:
+
+Przełączamy się na branch `develop`. Robimy jego update. Tworzymy nowego brancha. Robimy zadanie. Wysyłamy pull requesta ze `swojego` brancha na `develop`.
+
 ### Dokumentacje
 
 Przeczytajcie sobie troszkę tego: https://vuejs.org/v2/style-guide/ oraz https://vuejs.org/v2/guide/
