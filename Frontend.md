@@ -1,6 +1,8 @@
-## API
+## LINKI
 
 Link do API: http://korepetycjenajuzapi.azurewebsites.net/swagger/index.html
+
+Link do naszej strony (master): http://knj.srv1.meteomap.pl
 
 
 ## START
